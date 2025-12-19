@@ -52,6 +52,7 @@ build-lib-freetype   = ["ffmpeg-sys-next/build-lib-freetype"]
 build-lib-freebidi   = ["ffmpeg-sys-next/build-lib-freebidi"]
 build-lib-opencv     = ["ffmpeg-sys-next/build-lib-opencv"]
 build-lib-vmaf       = ["ffmpeg-sys-next/build-lib-vmaf"]
+build-lib-rubberband = ["ffmpeg-sys-next/build-lib-rubberband"]
 
 # encoders/decoders
 build-lib-aacplus          = ["ffmpeg-sys-next/build-lib-aacplus"]
@@ -114,5 +115,6 @@ version  = "0.25"
 optional = true
 
 [dependencies.ffmpeg-sys-next]
-version = "7.1.0"
+git = "https://github.com/hello-liang-shan/rust-ffmpeg-sys.git"
+branch = "lib"
 default-features = false
