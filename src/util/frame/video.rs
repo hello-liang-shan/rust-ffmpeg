@@ -358,6 +358,12 @@ impl From<Frame> for Video {
     }
 }
 
+impl Into<Frame> for Video {
+    fn into(self) -> Frame {
+        self.0
+    }
+}
+
 pub unsafe trait Component {
     fn is_valid(format: format::Pixel) -> bool;
 }

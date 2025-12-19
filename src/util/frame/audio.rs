@@ -267,6 +267,12 @@ impl From<Frame> for Audio {
     }
 }
 
+impl Into<Frame> for Audio {
+    fn into(self) -> Frame {
+        self.0
+    }
+}
+
 pub unsafe trait Sample {
     fn is_valid(format: format::Sample, channels: u16) -> bool;
 }
